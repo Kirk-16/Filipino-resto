@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solon Kitchen - Modern Filipino Cuisine</title>
+    <!-- Use the Inter font for a modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1A1A1A; /* Dark background for a sleek look */
+        }
+        .header-bg {
+            background-color: rgba(26, 26, 26, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        .text-filipino-gold {
+            color: #FFD700; /* A touch of gold for elegance */
+        }
+        .accent-red {
+            background-color: #D32F2F; /* A vibrant red accent */
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- Header & Navigation -->
+    <header class="header-bg py-4 shadow-lg fixed top-0 w-full z-50 transition-colors duration-300">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white tracking-wide">SOLON KITCHEN</a>
+            <nav>
+                <ul class="flex space-x-6 text-lg">
+                    <li><a href="#services" class="hover:text-filipino-gold transition-colors">Services</a></li>
+                    <li><a href="#products" class="hover:text-filipino-gold transition-colors">Menu</a></li>
+                    <li><a href="#contact" class="hover:text-filipino-gold transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[60vh] md:h-[90vh] flex items-center justify-center text-center overflow-hidden">
+            <!-- Using a placeholder image for the hero section background -->
+            <img src="restobackground.jpg" alt="A sleek, modern Filipino dining room" class="absolute inset-0 w-full h-full object-cover opacity-60">
+            <div class="relative z-10 flex flex-col items-center">
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight drop-shadow-lg mb-4">SOLON KITCHEN</h1>
+                <p class="text-lg md:text-2xl max-w-2xl drop-shadow-md">Modern Filipino Cuisine. An Ode to Heritage.</p>
+                <a href="#products" class="mt-8 px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-full shadow-lg transition-transform transform hover:scale-105">Discover Our Menu</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24 bg-[#1A1A1A] text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-white">Our Offerings</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <!-- Service 1: Dine-In -->
+                    <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 transition-transform transform hover:scale-105">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-filipino-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5H3a2 2 0 00-2 2v10a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2zM3 7h18l.001 10H3V7zm10 2.5a.5.5 0 100 1h1a.5.5 0 100-1h-1zm-6 0a.5.5 0 100 1h2a.5.5 0 100-1h-2zM12 15a3 3 0 100-6 3 3 0 000 6z"></path></svg>
+                        <h3 class="text-xl font-semibold mb-2">Dine-In Experience</h3>
+                        <p class="text-gray-400">Enjoy our exquisite dishes in a sophisticated and inviting atmosphere. Perfect for any occasion.</p>
+                    </div>
+
+                    <!-- Service 2: Catering -->
+                    <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 transition-transform transform hover:scale-105">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-filipino-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v3a2 2 0 01-2 2H5a2 2 0 01-2-2v-3H1v3a4 4 0 004 4h14a4 4 0 004-4v-3h-2zM21 7V4a2 2 0 00-2-2H5a2 2 0 00-2 2v3H1v3h22V7h-2zM5 4h14v3H5V4zm14 9V8h-2v4a1 1 0 01-2 0V8h-2v4a1 1 0 01-2 0V8h-2v4a1 1 0 01-2 0V8h-2v4a1 1 0 01-2 0V8H5v5a2 2 0 002 2h10a2 2 0 002-2z"></path></svg>
+                        <h3 class="text-xl font-semibold mb-2">Private Catering</h3>
+                        <p class="text-gray-400">Bring the flavors of Solon Kitchen to your next event with our personalized catering services.</p>
+                    </div>
+
+                    <!-- Service 3: Private Events -->
+                    <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 transition-transform transform hover:scale-105">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-filipino-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zm-1-8a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-2 0v-3h-1a1 1 0 01-1-1zm0-3a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+                        <h3 class="text-xl font-semibold mb-2">Special Occasions</h3>
+                        <p class="text-gray-400">Host your celebrations with us. We'll work with you to create a memorable culinary experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section (Menu) -->
+        <section id="products" class="py-16 md:py-24 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-white">Our Signature Menu</h2>
+
+                <!-- Staggered "Stairs" Layout for Menu Items -->
+                <div class="flex flex-col space-y-24">
+                    <!-- Item 1 -->
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                        <div class="md:w-1/2">
+                            <img src="chick adobo.jpg" alt="Chicken Adobo" class="w-full h-auto object-cover rounded-2xl shadow-lg border border-gray-700 transition-transform transform hover:scale-105">
+                        </div>
+                        <div class="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
+                            <h3 class="text-3xl md:text-4xl font-semibold text-white mb-2">Chicken Adobo</h3>
+                            <p class="text-lg text-gray-400">Our classic Adobo, slow-cooked to perfection with a rich blend of soy sauce and vinegar. A timeless staple.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="flex flex-col md:flex-row-reverse items-center md:space-x-reverse md:space-x-12">
+                        <div class="md:w-1/2">
+                            <img src="lechon kawali.jpg" alt="Lechon Kawali" class="w-full h-auto object-cover rounded-2xl shadow-lg border border-gray-700 transition-transform transform hover:scale-105">
+                        </div>
+                        <div class="md:w-1/2 text-center md:text-right mt-8 md:mt-0">
+                            <h3 class="text-3xl md:text-4xl font-semibold text-white mb-2">Lechon Kawali</h3>
+                            <p class="text-lg text-gray-400">Crispy pork belly, deep-fried to a golden brown. Served with our signature lechon sauce for an unforgettable crunch.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                        <div class="md:w-1/2">
+                            <img src="hipon sinigang.jpg" alt="Sinigang na Hipon" class="w-full h-auto object-cover rounded-2xl shadow-lg border border-gray-700 transition-transform transform hover:scale-105">
+                        </div>
+                        <div class="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
+                            <h3 class="text-3xl md:text-4xl font-semibold text-white mb-2">Sinigang na Hipon</h3>
+                            <p class="text-lg text-gray-400">A tangy and savory shrimp soup with tamarind and fresh vegetables, perfect for a rainy day.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="flex flex-col md:flex-row-reverse items-center md:space-x-reverse md:space-x-12">
+                        <div class="md:w-1/2">
+                            <img src="lumpia.jpg" alt="Crispy Lumpia" class="w-full h-auto object-cover rounded-2xl shadow-lg border border-gray-700 transition-transform transform hover:scale-105">
+                        </div>
+                        <div class="md:w-1/2 text-center md:text-right mt-8 md:mt-0">
+                            <h3 class="text-3xl md:text-4xl font-semibold text-white mb-2">Crispy Lumpia</h3>
+                            <p class="text-lg text-gray-400">Our hand-rolled spring rolls filled with seasoned ground pork and fresh vegetables, served with a sweet chili dip.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                        <div class="md:w-1/2">
+                            <img src="pansit canton.jpg" alt="Pancit Canton" class="w-full h-auto object-cover rounded-2xl shadow-lg border border-gray-700 transition-transform transform hover:scale-105">
+                        </div>
+                        <div class="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
+                            <h3 class="text-3xl md:text-4xl font-semibold text-white mb-2">Pancit Canton</h3>
+                            <p class="text-lg text-gray-400">Stir-fried noodles with a mix of fresh vegetables, chicken, and shrimp. A celebration in every bite.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Help Desk / Contact Section -->
+        <section id="contact" class="py-16 md:py-24 bg-[#1A1A1A] text-center">
+            <div class="container mx-auto px-4 max-w-2xl">
+                <h2 class="text-4xl md:text-5xl font-bold mb-8 text-white">Contact & Help</h2>
+                <p class="text-gray-400 mb-8">
+                    Have a question or need to make a reservation? Fill out the form below or reach out to us directly.
+                </p>
+                
+                <!-- Contact Form -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <input type="text" id="name" name="name" placeholder="Your Name" class="w-full px-4 py-3 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-filipino-gold">
+                        </div>
+                        <div>
+                            <input type="email" id="email" name="email" placeholder="Your Email" class="w-full px-4 py-3 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-filipino-gold">
+                        </div>
+                        <div>
+                            <textarea id="message" name="message" rows="4" placeholder="Your Message" class="w-full px-4 py-3 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-filipino-gold"></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-3 accent-red hover:bg-red-700 text-white font-bold rounded-lg transition-colors">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="mt-12 text-gray-400">
+                    <p class="text-xl mb-2">Find us at:</p>
+                    <p class="mb-1">123 Sarap Street, Makati, Philippines</p>
+                    <p class="mb-1">solonkitchen@gmail.com | (02) 123-4567</p>
+                    <p class="text-sm mt-4">Opening Hours: Mon-Sun: 11 AM - 10 PM</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Solon Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
